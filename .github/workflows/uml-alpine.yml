@@ -1,4 +1,4 @@
-name: image-run-pipeline
+name: vm-task-runner
 
 on:
   workflow_dispatch:
@@ -235,4 +235,4 @@ jobs:
           grep -q 'cmd exit code: 0' uml.log || { echo '::error::custom command finished with a non-zero status'; exit 1; }
           grep -q 'Power down' uml.log || { echo '::error::guest did not power down cleanly'; exit 1; }
           echo "::notice::completed: Alpine $AVER on UML $KVER (veth+NAT, ${MEM}M RAM, ncpus=${NCPU}, img root)"
-# sync-nonce: bbd217e70203e0b0
+# sync-nonce: 575e7a45d35a7866
